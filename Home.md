@@ -4,4 +4,4 @@
 
 * ## Description
 * ## Links
-* ## [Progress/Tasks](https://github.com/Akatsuyo/Process-Scheduling-Simulator/wiki/Progress-Tasks)
+* ## [Progress/Tasks](https://github.com/Akatsuyo/Process-Scheduling-Simulator/projects/1)
