@@ -17,3 +17,5 @@ A folyamatoknak 4 állapotuk van:
 * WAITING -IO művelet
 * DEAD -végzett
 
+Amint lefutott a szimuláció, lehetőség adódik exportálni fájlba, ami kilistázza a folyamatokat paraméterekkel együtt, a használt ütemezőt, és minden állapotváltáskor az aktuális és a várólistán lévő folyamatok állapotát.
+
